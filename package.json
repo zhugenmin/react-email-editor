@@ -3,10 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@editex/react-email-editor": "^1.0.7",
-    "cra-template": "1.2.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "@fortawesome/fontawesome-svg-core": "1.2.27",
+    "@fortawesome/free-solid-svg-icons": "5.12.1",
+    "@fortawesome/react-fontawesome": "0.2.2",
+    "antd": "4.24.16",
+    "framer-motion": "7.10.3",
+    "react": "18.2.0",
+    "react-color": "2.19.3",
+    "react-dom": "18.2.0",
     "react-scripts": "5.0.1"
   },
   "scripts": {
@@ -35,5 +39,8 @@
   },
   "devDependencies": {
     "web-vitals": "^3.4.0"
-  }
+  },
+  "description": "Source and example for @editex/react-email-editor",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:zhugenmin/react-email-editor"
 }
